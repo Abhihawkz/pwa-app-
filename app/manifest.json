@@ -1,0 +1,71 @@
+{
+  "name": "FoodieExpress - Food Delivery App",
+  "short_name": "FoodieExpress",
+  "description": "Order your favorite food from local restaurants with fast delivery",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#f97316",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "id":"/",
+  "lang": "en",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "/icon-1.png",
+      "sizes": "66x66",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon.png",
+      "sizes": "176x176",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon2.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "categories": ["food", "shopping", "lifestyle"],
+  "shortcuts": [
+    {
+      "name": "Browse Restaurants",
+      "short_name": "Restaurants",
+      "description": "Browse available restaurants near you",
+      "url": "/restaurants",
+      "icons": [{ "src": "/icon.png", "sizes": "176x176" }]
+    },
+    {
+      "name": "My Orders",
+      "short_name": "Orders",
+      "description": "Track your current and past orders",
+      "url": "/orders",
+      "icons": [{ "src": "/icon.png", "sizes": "176x176" }]
+    },
+    {
+      "name": "Cart",
+      "short_name": "Cart",
+      "description": "View items in your cart",
+      "url": "/cart",
+      "icons": [{ "src": "/icon.png", "sizes": "176x176" }]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/iconscren.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "form_factor": "wide"
+    },
+    {
+    "src": "/iconscren.png",
+    "sizes": "1024x1024",
+    "type": "image/png"
+  }
+  ]
+}
